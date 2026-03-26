@@ -1,0 +1,59 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+	color:#362752;
+}
+
+.formulario{
+    width: 350px;
+    background-color: white;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+h2{
+    text-align: center;
+}
+
+input{
+    width: 94%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #362752;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+
+}
+
+button:hover{
+    background-color: #CDCAE0;
+}
+/* Logo */
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    width: 100px;
+    margin-right: 10px;
+}
+
+.logo h1{
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
